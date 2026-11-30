@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "小鱼 · 豆包画笔",
+  "version": "1.3.0",
+  "description": "在你指定的豆包网页生成一张画，交给本机的大肥鱼。",
+  "permissions": [
+    "storage",
+    "downloads"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:49376/*"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_popup": "panel.html",
+    "default_title": "小鱼的豆包画笔"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.doubao.com/*"
+      ],
+      "js": [
+        "brush-page.js",
+        "page.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

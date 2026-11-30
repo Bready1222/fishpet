@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@deepseek-ai/dsh": "0.2.2-rc.5",
+    "dsh-aurabot-qq": "file:../vendor/dsh-aurabot-qq-1.2.1.tgz",
+    "dsh-video-pipeline": "file:../vendor/dsh-video-pipeline-0.1.3.tgz",
+    "playwright-core": "1.56.1"
+  },
+  "optionalDependencies": {
+    "@ffmpeg-installer/win32-x64": "4.1.0"
+  }
+}
